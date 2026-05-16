@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>PricePortal DE</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<div class="header">
+  <span class="logo">🔀</span>
+  <span class="title">PricePortal DE</span>
+</div>
+
+<div class="stats-grid">
+  <div class="stat">
+    <div class="stat-val" id="total-clicks">—</div>
+    <div class="stat-label">Klicks gesamt</div>
+  </div>
+  <div class="stat">
+    <div class="stat-val" id="est-commission">—</div>
+    <div class="stat-label">Provision ~</div>
+  </div>
+</div>
+
+<div class="section-title">Suchmethode</div>
+<div class="search-type-bar">
+  <button class="st-btn" data-type="title">Titel</button>
+  <button class="st-btn" data-type="gtin">GTIN</button>
+  <button class="st-btn" data-type="sku">SKU</button>
+</div>
+
+<div class="section-title">Aktiviert auf</div>
+<div class="toggles">
+  <label class="toggle-row">
+    <span>MediaMarkt.de</span>
+    <input type="checkbox" id="toggle-mediamarkt" checked>
+  </label>
+  <label class="toggle-row">
+    <span>Saturn.de</span>
+    <input type="checkbox" id="toggle-saturn" checked>
+  </label>
+  <label class="toggle-row">
+    <span>Otto.de</span>
+    <input type="checkbox" id="toggle-otto" checked>
+  </label>
+  <label class="toggle-row">
+    <span>Kaufland.de</span>
+    <input type="checkbox" id="toggle-kaufland" checked>
+  </label>
+</div>
+
+<div class="section-title">Klicks nach Website</div>
+<div id="by-site" class="by-site"></div>
+
+<div class="footer">Tag: chrome-extension-pr-21</div>
+
+<script src="popup.js"></script>
+</body>
+</html>

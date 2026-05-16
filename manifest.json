@@ -1,0 +1,48 @@
+{
+  "manifest_version": 3,
+  "name": "PricePortal DE — Amazon Preisvergleich",
+  "version": "1.1.0",
+  "description": "Vergleiche MediaMarkt, Saturn, Otto und Kaufland sofort mit Amazon.de — mit Affiliate-Link.",
+  "permissions": ["storage", "activeTab", "cookies"],
+  "host_permissions": [
+    "*://*.mediamarkt.de/*",
+    "*://*.saturn.de/*",
+    "*://*.otto.de/*",
+    "*://*.kaufland.de/*",
+    "*://*.amazon.de/*"
+  ],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.mediamarkt.de/*",
+        "*://*.saturn.de/*",
+        "*://*.otto.de/*",
+        "*://*.kaufland.de/*"
+      ],
+      "js": [
+        "amazon-search.js",
+        "extractors/mediamarkt.js",
+        "extractors/saturn.js",
+        "extractors/otto.js",
+        "extractors/kaufland.js",
+        "widget.js",
+        "content.js"
+      ],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/16.png",
+      "48": "icons/48.png"
+    }
+  },
+  "icons": { "48": "icons/48.png", "128": "icons/128.png" },
+  "web_accessible_resources": [{
+    "resources": ["Amazon-Logo-2000.png", "icons/128.png"],
+    "matches": ["*://*.mediamarkt.de/*","*://*.saturn.de/*","*://*.otto.de/*","*://*.kaufland.de/*"]
+  }]
+}

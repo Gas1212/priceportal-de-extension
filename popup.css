@@ -1,0 +1,145 @@
+/* PricePortal DE — popup.css */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+  width: 260px;
+  background: #fff;
+  color: #222;
+  font-size: 13px;
+}
+
+.header {
+  background: #232f3e;
+  color: #FF9900;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.logo { font-size: 16px; }
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background: #eee;
+  border-bottom: 1px solid #eee;
+}
+
+.stat {
+  background: #fff;
+  padding: 10px 12px;
+  text-align: center;
+}
+
+.stat-val {
+  font-size: 20px;
+  font-weight: bold;
+  color: #232f3e;
+  line-height: 1.2;
+}
+
+.stat-label {
+  font-size: 10px;
+  color: #888;
+  margin-top: 2px;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.section-title {
+  font-size: 10px;
+  font-weight: bold;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  padding: 8px 12px 4px;
+  background: #f9f9f9;
+  border-top: 1px solid #eee;
+}
+
+.search-type-bar {
+  display: flex;
+  padding: 8px 12px;
+  gap: 6px;
+  background: #fff;
+}
+
+.st-btn {
+  flex: 1;
+  padding: 5px 0;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: #f5f5f5;
+  color: #555;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.st-btn.active {
+  background: #FF9900;
+  border-color: #FF9900;
+  color: #fff;
+  font-weight: bold;
+}
+
+.toggles { background: #fff; }
+
+.toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  border-bottom: 1px solid #f0f0f0;
+  cursor: pointer;
+}
+
+.toggle-row:hover { background: #fafafa; }
+.toggle-row:last-child { border-bottom: none; }
+
+.toggle-row input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #FF9900;
+  cursor: pointer;
+}
+
+.by-site {
+  padding: 6px 12px 8px;
+  background: #fff;
+  border-top: 1px solid #eee;
+}
+
+.by-site-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3px 0;
+  font-size: 12px;
+  color: #444;
+}
+
+.by-site-count {
+  font-weight: bold;
+  color: #FF9900;
+}
+
+.by-site-empty {
+  color: #bbb;
+  font-size: 12px;
+  text-align: center;
+  padding: 6px 0;
+}
+
+.footer {
+  text-align: center;
+  font-size: 10px;
+  color: #bbb;
+  padding: 8px;
+  border-top: 1px solid #f0f0f0;
+  background: #fafafa;
+}
